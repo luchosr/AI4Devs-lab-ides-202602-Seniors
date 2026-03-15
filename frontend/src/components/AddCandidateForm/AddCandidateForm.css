@@ -1,0 +1,20 @@
+.add-candidate-form {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  max-width: 900px;
+}
+
+.add-candidate-form .card {
+  border-radius: 8px;
+}
+
+.add-candidate-form .card-header {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.add-candidate-form .education-entry,
+.add-candidate-form .work-experience-entry {
+  background-color: #f8f9fa;
+  border-radius: 6px;
+}
