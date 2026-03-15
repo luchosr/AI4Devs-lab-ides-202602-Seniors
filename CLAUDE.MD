@@ -1,0 +1,1 @@
+/specs/base-standards.mdc
