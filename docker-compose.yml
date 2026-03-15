@@ -10,3 +10,23 @@ services:
       POSTGRES_DB: LTIdb
     ports:
       - 5432:5432
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  backend:
+    build: ./backend
+    restart: always
+    depends_on:
+      - db
+    environment:
+      DATABASE_URL: postgresql://LTIdbUser:D1ymf8wyQEGthFR1E9xhCq@db:5432/LTIdb
+      PORT: 3010
+      NODE_ENV: development
+    ports:
+      - 3010:3010
+    volumes:
+      - candidate_uploads:/app/uploads
+
+volumes:
+  postgres_data:
+  candidate_uploads:
