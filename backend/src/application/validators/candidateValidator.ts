@@ -1,4 +1,4 @@
-const NAME_REGEX = /^[a-zA-ZáéíóúüñÁÉÍÓÚÜÑ]{2,100}$/;
+const NAME_REGEX = /^[a-zA-ZáéíóúüñÁÉÍÓÚÜÑ][a-zA-ZáéíóúüñÁÉÍÓÚÜÑ ]{1,99}$/;
 const EMAIL_REGEX = /^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$/;
 const PHONE_REGEX = /^[679]\d{8}$/;
 

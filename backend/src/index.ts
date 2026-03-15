@@ -1,5 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
 import express from 'express';
+import cors from 'cors';
 import dotenv from 'dotenv';
 import candidateRoutes from './presentation/routes/candidateRoutes';
 
@@ -9,6 +10,7 @@ export const app = express();
 
 const port = 3010;
 
+app.use(cors());
 app.use(express.json());
 
 app.get('/', (req, res) => {
